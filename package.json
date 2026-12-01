@@ -1,0 +1,23 @@
+{
+  "name": "claude-video-edit-motion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion replica of the hand-drawn Claude video editing motion animation (claude_剪视频过程motion).",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render ClaudeEditMotion out/claude-edit-motion.mp4",
+    "still": "remotion still ClaudeEditMotion",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.286"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.286",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}
